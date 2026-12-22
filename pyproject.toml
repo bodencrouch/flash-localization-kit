@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flash-localization-kit"
+version = "0.1.0"
+description = "Local SWF inspection, anchored tag transfer, and localization evidence tools"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+images = ["Pillow>=10"]
+
+[project.scripts]
+flashkit = "flashkit.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["flashkit"]
